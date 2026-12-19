@@ -8,7 +8,7 @@ const studentRoutes = require("./routes/studentRoutes");
 const app = express();
 //Middleware
 
-app.use(cors());
+app.use(cors({origin: "https://recruitment-ashy-chi.vercel.app/"}));
 app.use(express.json());
 
 //student routes
